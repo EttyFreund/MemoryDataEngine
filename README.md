@@ -1,0 +1,1 @@
+High-Performance In-Memory Data Engine & Management UI Developed a lightweight, type-safe data engine in .NET 8 supporting dynamic schema definition and real-time CRUD operations. Engineered a professional, responsive interface with an integrated logging system for seamless data visualization and infrastructure monitoring
